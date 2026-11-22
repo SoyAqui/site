@@ -10,6 +10,25 @@
  */
 
 window.newsData = [
+{
+id: 'news-38',
+title: 'Божественная Литургия в Неделю 25 по Пятидесятнице',
+date: '2026-11-22',
+thumbnail: 'assets/images/news/news_38/news-38-thumb.webp?v=dc1d4965',
+photos: [
+'1.jpg',
+'2.jpg',
+'3.jpg',
+'4.jpg',
+'5.jpg',
+'6.jpg',
+'7.jpg',
+'8.jpg',
+'9.jpg',
+'10.jpg'
+  ]
+},
+
     {
   id: 'news-37',
   title: 'Сегодня в воскресной школе нашего Храма прошли занятие для детей и их родителей!',

@@ -14,7 +14,7 @@ window.newsData = [
 id: 'news-38',
 title: 'Божественная Литургия в Неделю 25 по Пятидесятнице',
 date: '2026-11-22',
-thumbnail: 'assets/images/news/news_38/news-38-thumb.webp?v=dc1d4965',
+thumbnail: 'assets/images/news/news_38/news-38-thumb.webp?v=a5188eb4',
 photos: [
 '1.jpg',
 '2.jpg',

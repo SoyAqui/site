@@ -23,7 +23,25 @@ photos: [
 '5.jpg',
 '6.jpg',
 '7.jpg',
-'8.jpg', ]
+'8.jpg']
+},
+{
+id: 'news-41',
+title: 'Начало Рождественского поста',
+date: '2026-11-30',
+thumbnail: 'assets/images/news/news_41/news-41-thumb.webp?&v=8f21e208',
+photos: [
+'1.jpg',
+'2.jpg',
+'3.jpg',
+'4.jpg',
+'5.jpg',
+'6.jpg',
+'7.jpg',
+'8.jpg',
+'9.jpg',
+'10.jpg'
+]
 },
 {
 id: 'news-39',

@@ -10,6 +10,75 @@
  */
 
 window.newsData = [
+{ id: 'news-48',
+title: 'Божественная Литургия в честь памяти святого преподобного Стилиана Пафлагонского!',
+date: '2026-12-09',
+thumbnail: 'assets/images/news/news_48/news-48-thumb.webp?&v=b0e496e1',
+photos: [
+'1.jpg',
+'2.jpg',
+'3.jpg',
+'4.jpg',
+'5.jpg',
+'6.jpg',
+'7.jpg',
+'8.jpg'
+]
+},
+{id: 'news-47',
+title: 'Директор Воскресной школы нашего храма Маргарита Александровна Мамонова удостоена благодарности Губернатора Ульяновской области Алексея Юрьевича Русских',
+date: '2026-12-08',
+thumbnail: 'assets/images/news/news_47/news-47-thumb.webp?&v=5569be96',
+photos: [
+'1.jpg',
+'2.jpg',
+'3.jpg',
+]
+},
+{id: 'news-46',
+title: 'Молебен святому преподобному Стилиану Пафлагонскому',
+date: '2026-12-08',
+thumbnail: 'assets/images/news/news_46/news-46-thumb.webp?&v=ab7ec0ab',
+photos: [
+'1.jpg',
+'2.jpg',
+'3.jpg',
+'4.jpg',
+'5.jpg',
+'6.jpg',
+'7.jpg'
+]
+},
+
+{ id: 'news-45',
+title: 'Божественная Литургия в неделю 27 по Пятидесятнице',
+date: '2026-12-07',
+thumbnail: 'assets/images/news/news_45/news-45-thumb.webp?&v=b69d5ad0',
+photos: [
+'1.jpg',
+'2.jpg',
+'3.jpg',
+'4.jpg',
+'5.jpg',
+'6.jpg',
+'7.jpg',
+'8.jpg',
+'9.jpg',
+]
+},
+{
+id: 'news-44',
+title: 'Благотоворительная акция "Спасибо, Мама"',
+date: '2026-12-06',
+thumbnail: 'assets/images/news/news_44/news-44-thumb.webp?&v=833235f2',
+photos: [
+'1.jpg',
+'2.jpg',
+'3.jpg',
+'4.jpg',
+'5.jpg'
+]
+},
 {
 id: 'news-43',
 title: 'Божественная Литургия день празднования Введения (Входа) во храм Пресвятой Владычицы нашей Богородицы и Приснодевы Марии',
